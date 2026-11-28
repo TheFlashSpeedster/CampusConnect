@@ -1,0 +1,85 @@
+- generic [ref=f11e3]:
+  - banner [ref=f11e4]:
+    - generic [ref=f11e5]:
+      - generic [ref=f11e6]:
+        - link "CC CampusConnect LPU campus" [ref=f11e7] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f11e8]: CC
+          - generic [ref=f11e9]:
+            - generic [ref=f11e10]: CampusConnect
+            - generic [ref=f11e11]: LPU campus
+        - navigation "Primary" [ref=f11e12]:
+          - link "Home" [ref=f11e13] [cursor=pointer]:
+            - /url: /
+          - link "Explore" [ref=f11e18] [cursor=pointer]:
+            - /url: /explore
+          - link "Calendar" [ref=f11e23] [cursor=pointer]:
+            - /url: /calendar
+          - link "Saved" [ref=f11e27] [cursor=pointer]:
+            - /url: /saved
+          - link "Organise" [ref=f11e31] [cursor=pointer]:
+            - /url: /organise
+          - link "Admin" [ref=f11e34] [cursor=pointer]:
+            - /url: /admin/approvals
+      - generic [ref=f11e38]:
+        - button "Toggle Theme" [ref=f11e39] [cursor=pointer]
+        - link "Prof." [ref=f11e46] [cursor=pointer]:
+          - /url: /account
+  - main [ref=f11e51]:
+    - generic [ref=f11e52]:
+      - generic [ref=f11e53]:
+        - link "Home" [ref=f11e54] [cursor=pointer]:
+          - /url: /
+        - button "Help" [ref=f11e58] [cursor=pointer]
+      - generic [ref=f11e59]:
+        - heading "Admin account" [level=1] [ref=f11e60]
+        - paragraph [ref=f11e61]: Your profile, access and preferences
+      - generic [ref=f11e62]:
+        - paragraph [ref=f11e63]: Admin · Campus access
+        - heading "Prof. Ramesh Verma" [level=2] [ref=f11e64]
+        - paragraph [ref=f11e65]: Student affairs · LPU campus
+        - paragraph [ref=f11e66]: superadmin@campusconnect.internal
+      - generic [ref=f11e67]:
+        - generic [ref=f11e68]:
+          - paragraph [ref=f11e69]: "06"
+          - paragraph [ref=f11e70]: To review
+        - generic [ref=f11e71]:
+          - paragraph [ref=f11e72]: "02"
+          - paragraph [ref=f11e73]: Reports
+        - generic [ref=f11e74]:
+          - paragraph [ref=f11e75]: "18"
+          - paragraph [ref=f11e76]: Clubs
+      - link "Open review queue" [ref=f11e77] [cursor=pointer]:
+        - /url: /admin/approvals
+      - generic [ref=f11e78]:
+        - heading "Campus administration" [level=3] [ref=f11e79]
+        - generic [ref=f11e80]:
+          - link "Event approvals Review submissions before they go live 06" [ref=f11e81] [cursor=pointer]:
+            - /url: /admin/approvals
+            - generic [ref=f11e82]:
+              - paragraph [ref=f11e83]: Event approvals
+              - paragraph [ref=f11e84]: Review submissions before they go live
+            - generic [ref=f11e85]: "06"
+          - link "Reported content Keep the campus community safe 02" [ref=f11e89] [cursor=pointer]:
+            - /url: /admin/venues
+            - generic [ref=f11e90]:
+              - paragraph [ref=f11e91]: Reported content
+              - paragraph [ref=f11e92]: Keep the campus community safe
+            - generic [ref=f11e93]: "02"
+          - link [ref=f11e97] [cursor=pointer]:
+            - /url: /admin/system
+            - generic [ref=f11e98]:
+              - paragraph [ref=f11e99]: Users & roles
+              - paragraph [ref=f11e100]: Manage student and organiser access
+      - generic [ref=f11e103]:
+        - heading "Settings" [level=3] [ref=f11e104]
+        - generic [ref=f11e105]:
+          - link "Campus settings LPU" [ref=f11e106] [cursor=pointer]:
+            - /url: /admin/venues
+            - generic [ref=f11e107]: Campus settings
+            - generic [ref=f11e108]: LPU
+          - link "Security & audit log" [ref=f11e112] [cursor=pointer]:
+            - /url: /admin/system
+      - generic [ref=f11e116]:
+        - button "Sign out" [ref=f11e117] [cursor=pointer]
+        - paragraph [ref=f11e118]: Administrative activity is recorded for security

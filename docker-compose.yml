@@ -1,0 +1,43 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: campusconnect-backend
+    restart: unless-stopped
+    ports:
+      - "5001:5001"
+    environment:
+      - NODE_ENV=production
+      - PORT=5001
+      - DB_PATH=/app/data/campusconnect.db
+      - UPLOAD_DIR=/app/data/uploads
+      - JWT_SECRET=campusconnect-production-secret-key-change-me
+      - JWT_EXPIRES_IN=7d
+      - TIMEZONE=Asia/Kolkata
+      - FRONTEND_URL=http://localhost
+    volumes:
+      # Persistent named volume for SQLite database & uploaded media
+      - campusconnect-data:/app/data
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5001/api/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    container_name: campusconnect-frontend
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+
+volumes:
+  campusconnect-data:
+    driver: local

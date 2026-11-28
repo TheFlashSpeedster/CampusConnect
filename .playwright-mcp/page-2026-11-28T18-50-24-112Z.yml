@@ -1,0 +1,29 @@
+- generic [ref=f14e3]:
+  - banner [ref=f14e4]:
+    - generic [ref=f14e5]:
+      - generic [ref=f14e6]:
+        - link "CC CampusConnect LPU campus" [ref=f14e7] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f14e8]: CC
+          - generic [ref=f14e9]:
+            - generic [ref=f14e10]: CampusConnect
+            - generic [ref=f14e11]: LPU campus
+        - navigation "Primary" [ref=f14e12]:
+          - link "Home" [ref=f14e13] [cursor=pointer]:
+            - /url: /
+          - link "Explore" [ref=f14e18] [cursor=pointer]:
+            - /url: /explore
+          - link "Calendar" [ref=f14e23] [cursor=pointer]:
+            - /url: /calendar
+          - link "Saved" [ref=f14e27] [cursor=pointer]:
+            - /url: /saved
+          - link "Organise" [ref=f14e31] [cursor=pointer]:
+            - /url: /organise
+      - generic [ref=f14e34]:
+        - button "Toggle Theme" [ref=f14e35] [cursor=pointer]
+        - link "Priya" [ref=f14e42] [cursor=pointer]:
+          - /url: /account
+  - main [ref=f14e47]:
+    - generic [ref=f14e48]:
+      - heading "Access Restricted" [level=2] [ref=f14e49]
+      - paragraph [ref=f14e50]: Your account role (student) lacks permissions for this section.

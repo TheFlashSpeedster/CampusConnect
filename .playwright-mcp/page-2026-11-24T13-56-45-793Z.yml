@@ -1,0 +1,453 @@
+- generic [ref=f5e3]:
+  - banner [ref=f5e4]:
+    - generic [ref=f5e5]:
+      - generic [ref=f5e6]:
+        - link "CC CampusConnect LPU Phagwara" [ref=f5e7] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f5e8]: CC
+          - generic [ref=f5e9]:
+            - generic [ref=f5e10]: CampusConnect
+            - generic [ref=f5e11]: LPU Phagwara
+        - navigation [ref=f5e12]:
+          - link "Discover" [ref=f5e13] [cursor=pointer]:
+            - /url: /
+          - link "Browse" [ref=f5e17] [cursor=pointer]:
+            - /url: /events
+          - link "Calendar" [ref=f5e22] [cursor=pointer]:
+            - /url: /calendar
+          - link "My Tickets" [ref=f5e25] [cursor=pointer]:
+            - /url: /my-events
+          - link "Organiser Hub" [ref=f5e93] [cursor=pointer]:
+            - /url: /organiser
+          - link "Approvals & Venues" [ref=f5e29] [cursor=pointer]:
+            - /url: /admin/approvals
+          - link "DT Hub" [ref=f5e32] [cursor=pointer]:
+            - /url: /design-thinking
+          - link "Admin" [ref=f5e99] [cursor=pointer]:
+            - /url: /admin/system
+      - generic [ref=f5e36]:
+        - button "Toggle Theme" [ref=f5e37] [cursor=pointer]
+        - button "Notifications" [ref=f5e41] [cursor=pointer]
+        - button "P Prof. Ramesh Verma super admin" [ref=f5e103] [cursor=pointer]:
+          - generic [ref=f5e47]: P
+          - generic [ref=f5e48]:
+            - generic [ref=f5e49]: Prof. Ramesh Verma
+            - generic [ref=f5e50]: super admin
+  - main [ref=f5e51]:
+    - generic [ref=f5e104]:
+      - generic [ref=f5e106]:
+        - generic [ref=f5e107]:
+          - generic [ref=f5e108]: Lovely Professional University, Phagwara · Zero Clash Platform
+          - heading "CampusConnect — LPU Event Discovery & Clash Management" [level=1] [ref=f5e113]
+          - paragraph [ref=f5e114]: Explore hackathons, YouthVibe fests, technical masterclasses, and club meetups across Block 38, Unipolis, and Shanti Devi Mittal Auditorium with real-time clash avoidance.
+        - generic [ref=f5e115]:
+          - link "Browse All Events" [ref=f5e116] [cursor=pointer]:
+            - /url: /events
+          - link "Campus Calendar" [ref=f5e117] [cursor=pointer]:
+            - /url: /calendar
+      - generic [ref=f5e118]:
+        - generic [ref=f5e119]:
+          - generic [ref=f5e125]:
+            - heading "Recommended For You" [level=2] [ref=f5e126]
+            - paragraph [ref=f5e127]: Tailored from your interests, followed clubs, and campus activity
+          - link "See all" [ref=f5e128] [cursor=pointer]:
+            - /url: /events
+        - generic [ref=f5e131]:
+          - generic [ref=f5e132]:
+            - link [ref=f5e133] [cursor=pointer]:
+              - /url: /events/event-techtalk-today
+              - 'img "LPU TechTalk: Future of Agentic AI & Foundation Models" [ref=f5e134]'
+              - generic:
+                - generic: Talks & Seminars
+                - button "Save event" [ref=f5e135]
+            - generic [ref=f5e138]:
+              - generic [ref=f5e139]:
+                - generic [ref=f5e140]: Tue, 24 Nov, 09:21 pm
+                - link [ref=f5e144] [cursor=pointer]:
+                  - /url: /events/event-techtalk-today
+                  - 'heading "LPU TechTalk: Future of Agentic AI & Foundation Models" [level=3] [ref=f5e145]'
+                - generic [ref=f5e146]:
+                  - generic [ref=f5e147]: Block 38 Computer Science Auditorium
+                  - generic [ref=f5e152]: by Microsoft Learn Student Ambassadors (MLSA LPU)
+              - generic [ref=f5e153]:
+                - generic [ref=f5e154]: 449 seats left
+                - generic [ref=f5e161]: Free
+          - generic [ref=f5e162]:
+            - link [ref=f5e163] [cursor=pointer]:
+              - /url: /events/event-figma-masterclass
+              - 'img "DesignSprint: UI/UX & Design Systems in Figma" [ref=f5e164]'
+              - generic:
+                - generic: Design & Creative
+                - button "Save event" [ref=f5e165]
+            - generic [ref=f5e168]:
+              - generic [ref=f5e169]:
+                - generic [ref=f5e170]: Wed, 25 Nov, 07:21 pm
+                - link [ref=f5e174] [cursor=pointer]:
+                  - /url: /events/event-figma-masterclass
+                  - 'heading "DesignSprint: UI/UX & Design Systems in Figma" [level=3] [ref=f5e175]'
+                - generic [ref=f5e176]:
+                  - generic [ref=f5e177]: Creative Prototyping Studio
+                  - generic [ref=f5e182]: by LPU Design & Media Guild
+              - generic [ref=f5e183]:
+                - generic [ref=f5e184]: 49 seats left
+                - generic [ref=f5e191]: Free
+          - generic [ref=f5e192]:
+            - link [ref=f5e193] [cursor=pointer]:
+              - /url: /events/event-hackathon-2026
+              - 'img "HackLPU 2026: 36-Hour National AI & Web Sprint" [ref=f5e194]'
+              - generic:
+                - generic: Technical & Hackathons
+                - button "Save event" [ref=f5e195]
+            - generic [ref=f5e198]:
+              - generic [ref=f5e199]:
+                - generic [ref=f5e200]: Thu, 26 Nov, 07:21 pm
+                - link [ref=f5e204] [cursor=pointer]:
+                  - /url: /events/event-hackathon-2026
+                  - 'heading "HackLPU 2026: 36-Hour National AI & Web Sprint" [level=3] [ref=f5e205]'
+                - generic [ref=f5e206]:
+                  - generic [ref=f5e207]: Shanti Devi Mittal Auditorium (SDM Audi)
+                  - generic [ref=f5e212]: by Google Developer Groups on Campus (GDG LPU)
+              - generic [ref=f5e213]:
+                - generic [ref=f5e214]: 599 seats left
+                - generic [ref=f5e221]: Free
+          - generic [ref=f5e222]:
+            - link [ref=f5e223] [cursor=pointer]:
+              - /url: /events/event-cultural-unplugged
+              - 'img "YouthVibe Acoustic Night: Under the Stars" [ref=f5e224]'
+              - generic:
+                - generic: Cultural & Performing Arts
+                - button "Save event" [ref=f5e225]
+            - generic [ref=f5e228]:
+              - generic [ref=f5e229]:
+                - generic [ref=f5e230]: Sat, 28 Nov, 01:21 pm
+                - link [ref=f5e234] [cursor=pointer]:
+                  - /url: /events/event-cultural-unplugged
+                  - 'heading "YouthVibe Acoustic Night: Under the Stars" [level=3] [ref=f5e235]'
+                - generic [ref=f5e236]:
+                  - generic [ref=f5e237]: DSW Open Air Amphitheatre
+                  - generic [ref=f5e242]: by YouthVibe Cultural & Performing Arts Council
+              - generic [ref=f5e243]:
+                - generic [ref=f5e244]: 800 seats left
+                - generic [ref=f5e251]: Free
+          - generic [ref=f5e252]:
+            - link [ref=f5e253] [cursor=pointer]:
+              - /url: /events/event-robowars-2026
+              - img "RoboWars 2026 & Autonomous Drone Grand Prix" [ref=f5e254]
+              - generic:
+                - generic: Technical & Hackathons
+                - button "Save event" [ref=f5e255]
+            - generic [ref=f5e258]:
+              - generic [ref=f5e259]:
+                - generic [ref=f5e260]: Sun, 6 Dec, 05:21 am
+                - link [ref=f5e264] [cursor=pointer]:
+                  - /url: /events/event-robowars-2026
+                  - heading "RoboWars 2026 & Autonomous Drone Grand Prix" [level=3] [ref=f5e265]
+                - generic [ref=f5e266]:
+                  - generic [ref=f5e267]: Baldev Raj Mittal Unipolis
+                  - generic [ref=f5e272]: by Robovolution Robotics & AI Society
+              - generic [ref=f5e273]:
+                - generic [ref=f5e274]: 1500 seats left
+                - generic [ref=f5e281]: Free
+          - generic [ref=f5e282]:
+            - link [ref=f5e283] [cursor=pointer]:
+              - /url: /events/event-one-india-2026
+              - 'img "One India 2026: Pan-India Cultural Parade & Street Carnival" [ref=f5e284]'
+              - generic:
+                - generic: Cultural & Performing Arts
+                - button "Save event" [ref=f5e285]
+            - generic [ref=f5e288]:
+              - generic [ref=f5e289]:
+                - generic [ref=f5e290]: Sat, 12 Dec, 04:21 am
+                - link [ref=f5e294] [cursor=pointer]:
+                  - /url: /events/event-one-india-2026
+                  - 'heading "One India 2026: Pan-India Cultural Parade & Street Carnival" [level=3] [ref=f5e295]'
+                - generic [ref=f5e296]:
+                  - generic [ref=f5e297]: DSW Open Air Amphitheatre
+                  - generic [ref=f5e302]: by YouthVibe Cultural & Performing Arts Council
+              - generic [ref=f5e303]:
+                - generic [ref=f5e304]: 3500 seats left
+                - generic [ref=f5e311]: Free
+      - generic [ref=f5e312]:
+        - generic [ref=f5e318]:
+          - heading "Happening Today & Tomorrow" [level=2] [ref=f5e319]
+          - paragraph [ref=f5e320]: Imminent sessions taking place across campus
+        - generic [ref=f5e321]:
+          - generic [ref=f5e322]:
+            - link [ref=f5e323] [cursor=pointer]:
+              - /url: /events/event-techtalk-today
+              - 'img "LPU TechTalk: Future of Agentic AI & Foundation Models" [ref=f5e324]'
+              - generic:
+                - generic: Talks & Seminars
+                - button "Save event" [ref=f5e325]
+            - generic [ref=f5e328]:
+              - generic [ref=f5e329]:
+                - generic [ref=f5e330]: Tue, 24 Nov, 09:21 pm
+                - link [ref=f5e334] [cursor=pointer]:
+                  - /url: /events/event-techtalk-today
+                  - 'heading "LPU TechTalk: Future of Agentic AI & Foundation Models" [level=3] [ref=f5e335]'
+                - generic [ref=f5e336]:
+                  - generic [ref=f5e337]: Block 38 Computer Science Auditorium
+                  - generic [ref=f5e342]: by Microsoft Learn Student Ambassadors (MLSA LPU)
+              - generic [ref=f5e343]:
+                - generic [ref=f5e344]: Waitlist Open
+                - generic [ref=f5e351]: Free
+          - generic [ref=f5e352]:
+            - link [ref=f5e353] [cursor=pointer]:
+              - /url: /events/event-figma-masterclass
+              - 'img "DesignSprint: UI/UX & Design Systems in Figma" [ref=f5e354]'
+              - generic:
+                - generic: Design & Creative
+                - button "Save event" [ref=f5e355]
+            - generic [ref=f5e358]:
+              - generic [ref=f5e359]:
+                - generic [ref=f5e360]: Wed, 25 Nov, 07:21 pm
+                - link [ref=f5e364] [cursor=pointer]:
+                  - /url: /events/event-figma-masterclass
+                  - 'heading "DesignSprint: UI/UX & Design Systems in Figma" [level=3] [ref=f5e365]'
+                - generic [ref=f5e366]:
+                  - generic [ref=f5e367]: Creative Prototyping Studio
+                  - generic [ref=f5e372]: by LPU Design & Media Guild
+              - generic [ref=f5e373]:
+                - generic [ref=f5e374]: Waitlist Open
+                - generic [ref=f5e381]: Free
+      - generic [ref=f5e382]:
+        - generic [ref=f5e383]:
+          - generic [ref=f5e388]:
+            - heading "Coming Up This Week" [level=2] [ref=f5e389]
+            - paragraph [ref=f5e390]: Plan ahead for workshops, quizzes, and guild sessions
+          - link "View Calendar" [ref=f5e391] [cursor=pointer]:
+            - /url: /calendar
+        - generic [ref=f5e394]:
+          - generic [ref=f5e395]:
+            - link [ref=f5e396] [cursor=pointer]:
+              - /url: /events/event-techtalk-today
+              - 'img "LPU TechTalk: Future of Agentic AI & Foundation Models" [ref=f5e397]'
+              - generic:
+                - generic: Talks & Seminars
+                - button "Save event" [ref=f5e398]
+            - generic [ref=f5e401]:
+              - generic [ref=f5e402]:
+                - generic [ref=f5e403]: Tue, 24 Nov, 09:21 pm
+                - link [ref=f5e407] [cursor=pointer]:
+                  - /url: /events/event-techtalk-today
+                  - 'heading "LPU TechTalk: Future of Agentic AI & Foundation Models" [level=3] [ref=f5e408]'
+                - generic [ref=f5e409]:
+                  - generic [ref=f5e410]: Block 38 Computer Science Auditorium
+                  - generic [ref=f5e415]: by Microsoft Learn Student Ambassadors (MLSA LPU)
+              - generic [ref=f5e416]:
+                - generic [ref=f5e417]: Waitlist Open
+                - generic [ref=f5e424]: Free
+          - generic [ref=f5e425]:
+            - link [ref=f5e426] [cursor=pointer]:
+              - /url: /events/event-figma-masterclass
+              - 'img "DesignSprint: UI/UX & Design Systems in Figma" [ref=f5e427]'
+              - generic:
+                - generic: Design & Creative
+                - button "Save event" [ref=f5e428]
+            - generic [ref=f5e431]:
+              - generic [ref=f5e432]:
+                - generic [ref=f5e433]: Wed, 25 Nov, 07:21 pm
+                - link [ref=f5e437] [cursor=pointer]:
+                  - /url: /events/event-figma-masterclass
+                  - 'heading "DesignSprint: UI/UX & Design Systems in Figma" [level=3] [ref=f5e438]'
+                - generic [ref=f5e439]:
+                  - generic [ref=f5e440]: Creative Prototyping Studio
+                  - generic [ref=f5e445]: by LPU Design & Media Guild
+              - generic [ref=f5e446]:
+                - generic [ref=f5e447]: Waitlist Open
+                - generic [ref=f5e454]: Free
+          - generic [ref=f5e455]:
+            - link [ref=f5e456] [cursor=pointer]:
+              - /url: /events/event-hackathon-2026
+              - 'img "HackLPU 2026: 36-Hour National AI & Web Sprint" [ref=f5e457]'
+              - generic:
+                - generic: Technical & Hackathons
+                - button "Save event" [ref=f5e458]
+            - generic [ref=f5e461]:
+              - generic [ref=f5e462]:
+                - generic [ref=f5e463]: Thu, 26 Nov, 07:21 pm
+                - link [ref=f5e467] [cursor=pointer]:
+                  - /url: /events/event-hackathon-2026
+                  - 'heading "HackLPU 2026: 36-Hour National AI & Web Sprint" [level=3] [ref=f5e468]'
+                - generic [ref=f5e469]:
+                  - generic [ref=f5e470]: Shanti Devi Mittal Auditorium (SDM Audi)
+                  - generic [ref=f5e475]: by Google Developer Groups on Campus (GDG LPU)
+              - generic [ref=f5e476]:
+                - generic [ref=f5e477]: Waitlist Open
+                - generic [ref=f5e484]: Free
+          - generic [ref=f5e485]:
+            - link [ref=f5e486] [cursor=pointer]:
+              - /url: /events/event-cultural-unplugged
+              - 'img "YouthVibe Acoustic Night: Under the Stars" [ref=f5e487]'
+              - generic:
+                - generic: Cultural & Performing Arts
+                - button "Save event" [ref=f5e488]
+            - generic [ref=f5e491]:
+              - generic [ref=f5e492]:
+                - generic [ref=f5e493]: Sat, 28 Nov, 01:21 pm
+                - link [ref=f5e497] [cursor=pointer]:
+                  - /url: /events/event-cultural-unplugged
+                  - 'heading "YouthVibe Acoustic Night: Under the Stars" [level=3] [ref=f5e498]'
+                - generic [ref=f5e499]:
+                  - generic [ref=f5e500]: DSW Open Air Amphitheatre
+                  - generic [ref=f5e505]: by YouthVibe Cultural & Performing Arts Council
+              - generic [ref=f5e506]:
+                - generic [ref=f5e507]: Waitlist Open
+                - generic [ref=f5e514]: Free
+          - generic [ref=f5e515]:
+            - link [ref=f5e516] [cursor=pointer]:
+              - /url: /events/event-clash-seminar-a
+              - img "Web3 & Decentralized Identity Workshop" [ref=f5e517]
+              - generic:
+                - generic: Technical & Hackathons
+                - button "Save event" [ref=f5e518]
+            - generic [ref=f5e521]:
+              - generic [ref=f5e522]:
+                - generic [ref=f5e523]: Sat, 28 Nov, 07:21 pm
+                - link [ref=f5e527] [cursor=pointer]:
+                  - /url: /events/event-clash-seminar-a
+                  - heading "Web3 & Decentralized Identity Workshop" [level=3] [ref=f5e528]
+                - generic [ref=f5e529]:
+                  - generic [ref=f5e530]: CS Seminar Hall 101
+                  - generic [ref=f5e535]: by Google Developer Groups on Campus (GDG LPU)
+              - generic [ref=f5e536]:
+                - generic [ref=f5e537]: Waitlist Open
+                - generic [ref=f5e544]: Free
+          - generic [ref=f5e545]:
+            - link [ref=f5e546] [cursor=pointer]:
+              - /url: /events/event-battle-bands
+              - 'img "YouthVibe Battle of the Bands: Rock & Sufi Showcase" [ref=f5e547]'
+              - generic:
+                - generic: Cultural & Performing Arts
+                - button "Save event" [ref=f5e548]
+            - generic [ref=f5e551]:
+              - generic [ref=f5e552]:
+                - generic [ref=f5e553]: Mon, 30 Nov, 01:21 pm
+                - link [ref=f5e557] [cursor=pointer]:
+                  - /url: /events/event-battle-bands
+                  - 'heading "YouthVibe Battle of the Bands: Rock & Sufi Showcase" [level=3] [ref=f5e558]'
+                - generic [ref=f5e559]:
+                  - generic [ref=f5e560]: DSW Open Air Amphitheatre
+                  - generic [ref=f5e565]: by YouthVibe Cultural & Performing Arts Council
+              - generic [ref=f5e566]:
+                - generic [ref=f5e567]: Waitlist Open
+                - generic [ref=f5e574]: Free
+      - generic [ref=f5e575]:
+        - generic [ref=f5e583]:
+          - heading "Most Popular on Campus" [level=2] [ref=f5e584]
+          - paragraph [ref=f5e585]: Highest registered events by campus community members
+        - generic [ref=f5e586]:
+          - generic [ref=f5e587]:
+            - link [ref=f5e588] [cursor=pointer]:
+              - /url: /events/event-techtalk-today
+              - 'img "LPU TechTalk: Future of Agentic AI & Foundation Models" [ref=f5e589]'
+              - generic:
+                - generic: Talks & Seminars
+                - button "Save event" [ref=f5e590]
+            - generic [ref=f5e593]:
+              - generic [ref=f5e594]:
+                - generic [ref=f5e595]: Tue, 24 Nov, 09:21 pm
+                - link [ref=f5e599] [cursor=pointer]:
+                  - /url: /events/event-techtalk-today
+                  - 'heading "LPU TechTalk: Future of Agentic AI & Foundation Models" [level=3] [ref=f5e600]'
+                - generic [ref=f5e601]:
+                  - generic [ref=f5e602]: Block 38 Computer Science Auditorium
+                  - generic [ref=f5e607]: by Microsoft Learn Student Ambassadors (MLSA LPU)
+              - generic [ref=f5e608]:
+                - generic [ref=f5e609]: Waitlist Open
+                - generic [ref=f5e616]: Free
+          - generic [ref=f5e617]:
+            - link [ref=f5e618] [cursor=pointer]:
+              - /url: /events/event-figma-masterclass
+              - 'img "DesignSprint: UI/UX & Design Systems in Figma" [ref=f5e619]'
+              - generic:
+                - generic: Design & Creative
+                - button "Save event" [ref=f5e620]
+            - generic [ref=f5e623]:
+              - generic [ref=f5e624]:
+                - generic [ref=f5e625]: Wed, 25 Nov, 07:21 pm
+                - link [ref=f5e629] [cursor=pointer]:
+                  - /url: /events/event-figma-masterclass
+                  - 'heading "DesignSprint: UI/UX & Design Systems in Figma" [level=3] [ref=f5e630]'
+                - generic [ref=f5e631]:
+                  - generic [ref=f5e632]: Creative Prototyping Studio
+                  - generic [ref=f5e637]: by LPU Design & Media Guild
+              - generic [ref=f5e638]:
+                - generic [ref=f5e639]: Waitlist Open
+                - generic [ref=f5e646]: Free
+          - generic [ref=f5e647]:
+            - link [ref=f5e648] [cursor=pointer]:
+              - /url: /events/event-hackathon-2026
+              - 'img "HackLPU 2026: 36-Hour National AI & Web Sprint" [ref=f5e649]'
+              - generic:
+                - generic: Technical & Hackathons
+                - button "Save event" [ref=f5e650]
+            - generic [ref=f5e653]:
+              - generic [ref=f5e654]:
+                - generic [ref=f5e655]: Thu, 26 Nov, 07:21 pm
+                - link [ref=f5e659] [cursor=pointer]:
+                  - /url: /events/event-hackathon-2026
+                  - 'heading "HackLPU 2026: 36-Hour National AI & Web Sprint" [level=3] [ref=f5e660]'
+                - generic [ref=f5e661]:
+                  - generic [ref=f5e662]: Shanti Devi Mittal Auditorium (SDM Audi)
+                  - generic [ref=f5e667]: by Google Developer Groups on Campus (GDG LPU)
+              - generic [ref=f5e668]:
+                - generic [ref=f5e669]: Waitlist Open
+                - generic [ref=f5e676]: Free
+          - generic [ref=f5e677]:
+            - link [ref=f5e678] [cursor=pointer]:
+              - /url: /events/event-youthvibe-mega-fest
+              - 'img "YouthVibe 2026: Mega Global Open Fest Star Night" [ref=f5e679]'
+              - generic:
+                - generic: Cultural & Performing Arts
+                - button "Save event" [ref=f5e680]
+            - generic [ref=f5e683]:
+              - generic [ref=f5e684]:
+                - generic [ref=f5e685]: Thu, 17 Dec, 01:21 pm
+                - link [ref=f5e689] [cursor=pointer]:
+                  - /url: /events/event-youthvibe-mega-fest
+                  - 'heading "YouthVibe 2026: Mega Global Open Fest Star Night" [level=3] [ref=f5e690]'
+                - generic [ref=f5e691]:
+                  - generic [ref=f5e692]: Baldev Raj Mittal Unipolis
+                  - generic [ref=f5e697]: by YouthVibe Cultural & Performing Arts Council
+              - generic [ref=f5e698]:
+                - generic [ref=f5e699]: Waitlist Open
+                - generic [ref=f5e706]: Free
+          - generic [ref=f5e707]:
+            - link [ref=f5e708] [cursor=pointer]:
+              - /url: /events/event-cultural-unplugged
+              - 'img "YouthVibe Acoustic Night: Under the Stars" [ref=f5e709]'
+              - generic:
+                - generic: Cultural & Performing Arts
+                - button "Save event" [ref=f5e710]
+            - generic [ref=f5e713]:
+              - generic [ref=f5e714]:
+                - generic [ref=f5e715]: Sat, 28 Nov, 01:21 pm
+                - link [ref=f5e719] [cursor=pointer]:
+                  - /url: /events/event-cultural-unplugged
+                  - 'heading "YouthVibe Acoustic Night: Under the Stars" [level=3] [ref=f5e720]'
+                - generic [ref=f5e721]:
+                  - generic [ref=f5e722]: DSW Open Air Amphitheatre
+                  - generic [ref=f5e727]: by YouthVibe Cultural & Performing Arts Council
+              - generic [ref=f5e728]:
+                - generic [ref=f5e729]: Waitlist Open
+                - generic [ref=f5e736]: Free
+          - generic [ref=f5e737]:
+            - link [ref=f5e738] [cursor=pointer]:
+              - /url: /events/event-clash-seminar-a
+              - img "Web3 & Decentralized Identity Workshop" [ref=f5e739]
+              - generic:
+                - generic: Technical & Hackathons
+                - button "Save event" [ref=f5e740]
+            - generic [ref=f5e743]:
+              - generic [ref=f5e744]:
+                - generic [ref=f5e745]: Sat, 28 Nov, 07:21 pm
+                - link [ref=f5e749] [cursor=pointer]:
+                  - /url: /events/event-clash-seminar-a
+                  - heading "Web3 & Decentralized Identity Workshop" [level=3] [ref=f5e750]
+                - generic [ref=f5e751]:
+                  - generic [ref=f5e752]: CS Seminar Hall 101
+                  - generic [ref=f5e757]: by Google Developer Groups on Campus (GDG LPU)
+              - generic [ref=f5e758]:
+                - generic [ref=f5e759]: Waitlist Open
+                - generic [ref=f5e766]: Free

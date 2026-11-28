@@ -1,0 +1,81 @@
+- generic [ref=f3e3]:
+  - banner [ref=f3e4]:
+    - generic [ref=f3e5]:
+      - generic [ref=f3e6]:
+        - link "CC CampusConnect LPU campus" [ref=f3e7] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f3e8]: CC
+          - generic [ref=f3e9]:
+            - generic [ref=f3e10]: CampusConnect
+            - generic [ref=f3e11]: LPU campus
+        - navigation "Primary" [ref=f3e12]:
+          - link "Home" [ref=f3e13] [cursor=pointer]:
+            - /url: /
+          - link "Explore" [ref=f3e18] [cursor=pointer]:
+            - /url: /explore
+          - link "Calendar" [ref=f3e23] [cursor=pointer]:
+            - /url: /calendar
+          - link "Saved" [ref=f3e27] [cursor=pointer]:
+            - /url: /saved
+          - link "Organise" [ref=f3e31] [cursor=pointer]:
+            - /url: /organise
+      - generic [ref=f3e34]:
+        - button "Toggle Theme" [ref=f3e35] [cursor=pointer]
+        - link "Kabir" [ref=f3e307] [cursor=pointer]:
+          - /url: /account
+  - main [ref=f3e47]:
+    - generic [ref=f3e308]:
+      - generic [ref=f3e309]:
+        - link "Organiser" [ref=f3e310] [cursor=pointer]:
+          - /url: /organise
+        - button "Help" [ref=f3e314] [cursor=pointer]
+      - generic [ref=f3e315]:
+        - heading "Organiser account" [level=1] [ref=f3e316]
+        - paragraph [ref=f3e317]: Your profile, access and preferences
+      - generic [ref=f3e318]:
+        - paragraph [ref=f3e319]: Organiser · Verified club
+        - heading "Kabir Mehta" [level=2] [ref=f3e320]
+        - paragraph [ref=f3e321]: Technology community · LPU campus
+        - paragraph [ref=f3e322]: organiser@campusconnect.internal
+      - generic [ref=f3e323]:
+        - generic [ref=f3e324]:
+          - paragraph [ref=f3e325]: "03"
+          - paragraph [ref=f3e326]: Live events
+        - generic [ref=f3e327]:
+          - paragraph [ref=f3e328]: "3998"
+          - paragraph [ref=f3e329]: Registrations
+        - generic [ref=f3e330]:
+          - paragraph [ref=f3e331]: "01"
+          - paragraph [ref=f3e332]: Draft
+      - link "Manage club profile" [ref=f3e333] [cursor=pointer]:
+        - /url: /organiser/club
+      - generic [ref=f3e334]:
+        - heading "Organiser workspace" [level=3] [ref=f3e335]
+        - generic [ref=f3e336]:
+          - link "Manage events Live events, drafts and registrations 03" [ref=f3e337] [cursor=pointer]:
+            - /url: /organise
+            - generic [ref=f3e338]:
+              - paragraph [ref=f3e339]: Manage events
+              - paragraph [ref=f3e340]: Live events, drafts and registrations
+            - generic [ref=f3e341]: "03"
+          - link "Team & permissions Manage your organising team 05" [ref=f3e345] [cursor=pointer]:
+            - /url: /organiser/club
+            - generic [ref=f3e346]:
+              - paragraph [ref=f3e347]: Team & permissions
+              - paragraph [ref=f3e348]: Manage your organising team
+            - generic [ref=f3e349]: "05"
+          - generic [ref=f3e353]:
+            - generic [ref=f3e354]:
+              - paragraph [ref=f3e355]: Club verification
+              - paragraph [ref=f3e356]: Approved by campus administration
+            - generic [ref=f3e357]: Verified
+      - generic [ref=f3e361]:
+        - heading "Settings" [level=3] [ref=f3e362]
+        - generic [ref=f3e363]:
+          - button "Notifications On" [ref=f3e364] [cursor=pointer]:
+            - generic [ref=f3e365]: Notifications
+            - generic [ref=f3e366]: "On"
+          - button "Password & security" [ref=f3e370] [cursor=pointer]
+      - generic [ref=f3e374]:
+        - button "Sign out" [ref=f3e375] [cursor=pointer]
+        - paragraph [ref=f3e376]: You're managing the Kabir Mehta club account

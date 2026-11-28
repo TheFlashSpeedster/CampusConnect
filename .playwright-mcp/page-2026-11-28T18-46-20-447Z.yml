@@ -1,0 +1,100 @@
+- generic [ref=f7e3]:
+  - banner [ref=f7e4]:
+    - generic [ref=f7e5]:
+      - generic [ref=f7e6]:
+        - link "CC CampusConnect LPU campus" [ref=f7e7] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f7e8]: CC
+          - generic [ref=f7e9]:
+            - generic [ref=f7e10]: CampusConnect
+            - generic [ref=f7e11]: LPU campus
+        - navigation "Primary" [ref=f7e12]:
+          - link "Home" [ref=f7e13] [cursor=pointer]:
+            - /url: /
+          - link "Explore" [ref=f7e18] [cursor=pointer]:
+            - /url: /explore
+          - link "Calendar" [ref=f7e23] [cursor=pointer]:
+            - /url: /calendar
+          - link "Saved" [ref=f7e27] [cursor=pointer]:
+            - /url: /saved
+          - link "Organise" [ref=f7e31] [cursor=pointer]:
+            - /url: /organise
+          - link "Admin" [ref=f7e34] [cursor=pointer]:
+            - /url: /admin/approvals
+      - generic [ref=f7e38]:
+        - button "Toggle Theme" [ref=f7e39] [cursor=pointer]
+        - link "Prof." [ref=f7e46] [cursor=pointer]:
+          - /url: /account
+  - main [ref=f7e51]:
+    - generic [ref=f7e52]:
+      - generic [ref=f7e53]:
+        - generic [ref=f7e54]:
+          - heading "Venue Clearance & Approval Queue" [level=1] [ref=f7e55]
+          - paragraph [ref=f7e58]: Review submitted society events with automated conflict detection before granting official university approval
+        - generic [ref=f7e59]: 3 Pending Review
+      - generic [ref=f7e60]:
+        - generic [ref=f7e61]:
+          - heading "Pending Events (3)" [level=3] [ref=f7e62]
+          - generic [ref=f7e63]:
+            - generic [ref=f7e64] [cursor=pointer]:
+              - generic [ref=f7e65]:
+                - generic [ref=f7e66]: "Competitive Coding Sprint: Trees & Graphs"
+                - generic [ref=f7e67]: Hard Clash
+              - generic [ref=f7e68]:
+                - generic [ref=f7e69]: CodeChef & GfG Campus Chapter LPU
+                - generic [ref=f7e70]: ·
+                - generic [ref=f7e71]: CS Seminar Hall 101
+              - generic [ref=f7e72]: 28 Nov, 08:21 pm
+            - generic [ref=f7e73] [cursor=pointer]:
+              - generic [ref=f7e74]:
+                - generic [ref=f7e75]: Full Loop E2E Workshop
+                - generic [ref=f7e76]: Clear
+              - generic [ref=f7e77]:
+                - generic [ref=f7e78]: Google Developer Groups on Campus (GDG LPU)
+                - generic [ref=f7e79]: ·
+                - generic [ref=f7e80]: CS Seminar Hall 101
+              - generic [ref=f7e81]: 5 Dec, 02:00 pm
+            - generic [ref=f7e82] [cursor=pointer]:
+              - generic [ref=f7e83]:
+                - generic [ref=f7e84]: Autonomous Drone Swarm Demonstration
+                - generic [ref=f7e85]: Clear
+              - generic [ref=f7e86]:
+                - generic [ref=f7e87]: Robovolution Robotics & AI Society
+                - generic [ref=f7e88]: ·
+                - generic [ref=f7e89]: LPU Multi-Purpose Indoor Sports Complex
+              - generic [ref=f7e90]: 10 Dec, 10:21 am
+        - generic [ref=f7e92]:
+          - generic [ref=f7e93]:
+            - generic [ref=f7e94]:
+              - generic [ref=f7e95]: Technical & Hackathons
+              - generic [ref=f7e97]: Submitted by Kabir Mehta (organiser@campusconnect.internal)
+            - 'heading "Competitive Coding Sprint: Trees & Graphs" [level=2] [ref=f7e98]'
+          - generic [ref=f7e99]:
+            - generic [ref=f7e100]: Automated Schedule & Clash Analysis
+            - generic [ref=f7e106]:
+              - generic [ref=f7e107]: Hard Venue Clash Detected (1)
+              - list [ref=f7e108]:
+                - listitem [ref=f7e109]: Venue conflict with approved event "Web3 & Decentralized Identity Workshop" by Google Developer Groups on Campus (GDG LPU)
+              - paragraph [ref=f7e110]: Venue approval is blocked until the timing or venue is adjusted.
+          - generic [ref=f7e111]:
+            - generic [ref=f7e112]:
+              - generic [ref=f7e113]: Venue
+              - text: CS Seminar Hall 101 (Block 38 (Computer Science))
+            - generic [ref=f7e114]:
+              - generic [ref=f7e115]: Capacity
+              - generic [ref=f7e116]: "100 Seats (Venue max: 120)"
+            - generic [ref=f7e117]:
+              - generic [ref=f7e118]: Start Time (IST)
+              - text: 28/11/2026, 8:21:44 pm
+            - generic [ref=f7e119]:
+              - generic [ref=f7e120]: End Time (IST)
+              - text: 29/11/2026, 12:21:44 am
+          - generic [ref=f7e121]:
+            - generic [ref=f7e122]: Description
+            - paragraph [ref=f7e123]: Deep dive into advanced graph algorithms, BFS/DFS optimizations, and dynamic programming on trees for placement prep.
+          - generic [ref=f7e124]:
+            - generic [ref=f7e125]: Venue Admin Decision
+            - generic [ref=f7e126]:
+              - button "Approve & Publish" [ref=f7e127] [cursor=pointer]
+              - button "Request Schedule Change" [ref=f7e132] [cursor=pointer]
+              - button "Reject Submission" [ref=f7e136] [cursor=pointer]

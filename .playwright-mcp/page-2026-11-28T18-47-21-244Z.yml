@@ -1,0 +1,149 @@
+- generic [ref=f8e3]:
+  - banner [ref=f8e4]:
+    - generic [ref=f8e5]:
+      - generic [ref=f8e6]:
+        - link "CC CampusConnect LPU campus" [ref=f8e7] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f8e8]: CC
+          - generic [ref=f8e9]:
+            - generic [ref=f8e10]: CampusConnect
+            - generic [ref=f8e11]: LPU campus
+        - navigation "Primary" [ref=f8e12]:
+          - link "Home" [ref=f8e13] [cursor=pointer]:
+            - /url: /
+          - link "Explore" [ref=f8e18] [cursor=pointer]:
+            - /url: /explore
+          - link "Calendar" [ref=f8e23] [cursor=pointer]:
+            - /url: /calendar
+          - link "Saved" [ref=f8e27] [cursor=pointer]:
+            - /url: /saved
+          - link "Organise" [ref=f8e31] [cursor=pointer]:
+            - /url: /organise
+      - generic [ref=f8e34]:
+        - button "Toggle Theme" [ref=f8e35] [cursor=pointer]
+        - link "Account" [ref=f8e42] [cursor=pointer]:
+          - /url: /account
+  - main [ref=f8e47]:
+    - generic [ref=f8e48]:
+      - generic [ref=f8e50]:
+        - heading "CampusConnect" [level=1] [ref=f8e51]
+        - paragraph [ref=f8e52]: LPU campus · Real events from Macbease
+      - searchbox "Search events or clubs" [ref=f8e54]
+      - generic [ref=f8e55]:
+        - button "All events" [pressed] [ref=f8e56] [cursor=pointer]
+        - button "Tech" [ref=f8e57] [cursor=pointer]
+        - button "Cultural" [ref=f8e58] [cursor=pointer]
+        - button "Meetups" [ref=f8e59] [cursor=pointer]
+        - button "Sports" [ref=f8e60] [cursor=pointer]
+      - generic [ref=f8e61]:
+        - generic [ref=f8e62]:
+          - heading "Ongoing & upcoming" [level=2] [ref=f8e63]
+          - link "View all" [ref=f8e64] [cursor=pointer]:
+            - /url: /explore
+        - generic [ref=f8e65]:
+          - generic [ref=f8e67]:
+            - link "STRATATHON – National Simulation Fest 2026 28 NOV" [ref=f8e68] [cursor=pointer]:
+              - /url: /events/mb-stratathon-2026
+              - img "STRATATHON – National Simulation Fest 2026" [ref=f8e69]
+              - generic [ref=f8e70]: 28 NOV
+            - link "Cultural & Fests Ongoing STRATATHON – National Simulation Fest 2026 12:00 AM – 11:59 PM · Society for Management Learning Online 158 seats left by Society for Management Learning" [ref=f8e71] [cursor=pointer]:
+              - /url: /events/mb-stratathon-2026
+              - generic [ref=f8e72]:
+                - paragraph [ref=f8e73]: Cultural & Fests
+                - generic [ref=f8e74]: Ongoing
+              - heading "STRATATHON – National Simulation Fest 2026" [level=3] [ref=f8e75]
+              - paragraph [ref=f8e76]: 12:00 AM – 11:59 PM · Society for Management Learning
+              - paragraph [ref=f8e77]: Online
+              - generic [ref=f8e78]: 158 seats left
+              - generic [ref=f8e79]: by Society for Management Learning
+            - button "Remove STRATATHON – National Simulation Fest 2026 from saved" [pressed] [ref=f8e80] [cursor=pointer]
+          - generic [ref=f8e84]:
+            - link "Winter Wonderland 7 DEC" [ref=f8e85] [cursor=pointer]:
+              - /url: /events/mb-winter-wonderland-2026
+              - img "Winter Wonderland" [ref=f8e86]
+              - generic [ref=f8e87]: 7 DEC
+            - link "Cultural & Fests Ongoing Winter Wonderland 2:30 PM – 9:00 PM · Iqlipse lpu Helipad Ground, Lovely Professional University (LPU) 1080 seats left by Iqlipse lpu" [ref=f8e88] [cursor=pointer]:
+              - /url: /events/mb-winter-wonderland-2026
+              - generic [ref=f8e89]:
+                - paragraph [ref=f8e90]: Cultural & Fests
+                - generic [ref=f8e91]: Ongoing
+              - heading "Winter Wonderland" [level=3] [ref=f8e92]
+              - paragraph [ref=f8e93]: 2:30 PM – 9:00 PM · Iqlipse lpu
+              - paragraph [ref=f8e94]: Helipad Ground, Lovely Professional University (LPU)
+              - generic [ref=f8e95]: 1080 seats left
+              - generic [ref=f8e96]: by Iqlipse lpu
+            - button "Remove Winter Wonderland from saved" [pressed] [ref=f8e97] [cursor=pointer]
+      - button [ref=f8e100] [cursor=pointer]:
+        - generic [ref=f8e101]:
+          - paragraph [ref=f8e102]: Two plans, one time slot
+          - paragraph [ref=f8e103]: Check your calendar before registering.
+      - generic [ref=f8e106]:
+        - generic [ref=f8e107]:
+          - heading "Past & concluded events" [level=2] [ref=f8e108]
+          - link "Browse archive" [ref=f8e109] [cursor=pointer]:
+            - /url: /explore
+        - generic [ref=f8e110]:
+          - generic [ref=f8e112]:
+            - link "Tech4society 28 NOV" [ref=f8e113] [cursor=pointer]:
+              - /url: /events/mb-tech4society-2026
+              - img "Tech4society" [ref=f8e114]
+              - generic [ref=f8e115]: 28 NOV
+            - link "Tech & Coding Expired Tech4society 9:00 AM – 5:00 PM · Code Nexus LPU Campus 0 seats left by Code Nexus" [ref=f8e116] [cursor=pointer]:
+              - /url: /events/mb-tech4society-2026
+              - generic [ref=f8e117]:
+                - paragraph [ref=f8e118]: Tech & Coding
+                - generic [ref=f8e119]: Expired
+              - heading "Tech4society" [level=3] [ref=f8e120]
+              - paragraph [ref=f8e121]: 9:00 AM – 5:00 PM · Code Nexus
+              - paragraph [ref=f8e122]: LPU Campus
+              - generic [ref=f8e123]: 0 seats left
+              - generic [ref=f8e124]: by Code Nexus
+            - button "Save Tech4society" [ref=f8e125] [cursor=pointer]
+          - generic [ref=f8e129]:
+            - link "ECONEXUS 2026 INDO-SRILANKAN INTERNATIONAL QUIZ CONTEST 21 NOV" [ref=f8e130] [cursor=pointer]:
+              - /url: /events/mb-econexus-2026
+              - img "ECONEXUS 2026 INDO-SRILANKAN INTERNATIONAL QUIZ CONTEST" [ref=f8e131]
+              - generic [ref=f8e132]: 21 NOV
+            - link "Cultural & Fests Expired ECONEXUS 2026 INDO-SRILANKAN INTERNATIONAL QUIZ CONTEST 10:00 AM – 2:00 PM · THE ASCENDERS LPU Campus 0 seats left by THE ASCENDERS" [ref=f8e133] [cursor=pointer]:
+              - /url: /events/mb-econexus-2026
+              - generic [ref=f8e134]:
+                - paragraph [ref=f8e135]: Cultural & Fests
+                - generic [ref=f8e136]: Expired
+              - heading "ECONEXUS 2026 INDO-SRILANKAN INTERNATIONAL QUIZ CONTEST" [level=3] [ref=f8e137]
+              - paragraph [ref=f8e138]: 10:00 AM – 2:00 PM · THE ASCENDERS
+              - paragraph [ref=f8e139]: LPU Campus
+              - generic [ref=f8e140]: 0 seats left
+              - generic [ref=f8e141]: by THE ASCENDERS
+            - button "Save ECONEXUS 2026 INDO-SRILANKAN INTERNATIONAL QUIZ CONTEST" [ref=f8e142] [cursor=pointer]
+          - generic [ref=f8e146]:
+            - link "Pentaomnia Startup fest 21 NOV" [ref=f8e147] [cursor=pointer]:
+              - /url: /events/mb-pentaomnia-startup-2026
+              - img "Pentaomnia Startup fest" [ref=f8e148]
+              - generic [ref=f8e149]: 21 NOV
+            - link "Cultural & Fests Expired Pentaomnia Startup fest 11:00 AM – 5:00 PM · Pentaomnia LPU Campus 0 seats left by Pentaomnia" [ref=f8e150] [cursor=pointer]:
+              - /url: /events/mb-pentaomnia-startup-2026
+              - generic [ref=f8e151]:
+                - paragraph [ref=f8e152]: Cultural & Fests
+                - generic [ref=f8e153]: Expired
+              - heading "Pentaomnia Startup fest" [level=3] [ref=f8e154]
+              - paragraph [ref=f8e155]: 11:00 AM – 5:00 PM · Pentaomnia
+              - paragraph [ref=f8e156]: LPU Campus
+              - generic [ref=f8e157]: 0 seats left
+              - generic [ref=f8e158]: by Pentaomnia
+            - button "Save Pentaomnia Startup fest" [ref=f8e159] [cursor=pointer]
+          - generic [ref=f8e163]:
+            - link "INSIDE THE INDUSTRY 20 NOV" [ref=f8e164] [cursor=pointer]:
+              - /url: /events/mb-inside-the-industry-2026
+              - img "INSIDE THE INDUSTRY" [ref=f8e165]
+              - generic [ref=f8e166]: 20 NOV
+            - link "Meetups & Socials Expired INSIDE THE INDUSTRY 2:00 PM – 5:00 PM · GRIFFIN LPU Campus 0 seats left by GRIFFIN" [ref=f8e167] [cursor=pointer]:
+              - /url: /events/mb-inside-the-industry-2026
+              - generic [ref=f8e168]:
+                - paragraph [ref=f8e169]: Meetups & Socials
+                - generic [ref=f8e170]: Expired
+              - heading "INSIDE THE INDUSTRY" [level=3] [ref=f8e171]
+              - paragraph [ref=f8e172]: 2:00 PM – 5:00 PM · GRIFFIN
+              - paragraph [ref=f8e173]: LPU Campus
+              - generic [ref=f8e174]: 0 seats left
+              - generic [ref=f8e175]: by GRIFFIN
+            - button "Save INSIDE THE INDUSTRY" [ref=f8e176] [cursor=pointer]

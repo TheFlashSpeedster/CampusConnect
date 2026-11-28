@@ -1,0 +1,59 @@
+- generic [ref=f3e3]:
+  - banner [ref=f3e4]:
+    - generic [ref=f3e5]:
+      - generic [ref=f3e6]:
+        - link "CC CampusConnect LPU campus" [ref=f3e7] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f3e8]: CC
+          - generic [ref=f3e9]:
+            - generic [ref=f3e10]: CampusConnect
+            - generic [ref=f3e11]: LPU campus
+        - navigation "Primary" [ref=f3e12]:
+          - link "Home" [ref=f3e13] [cursor=pointer]:
+            - /url: /
+          - link "Explore" [ref=f3e18] [cursor=pointer]:
+            - /url: /explore
+          - link "Calendar" [ref=f3e23] [cursor=pointer]:
+            - /url: /calendar
+          - link "Saved" [ref=f3e27] [cursor=pointer]:
+            - /url: /saved
+          - link "Organise" [ref=f3e31] [cursor=pointer]:
+            - /url: /organise
+      - generic [ref=f3e34]:
+        - button "Toggle Theme" [ref=f3e35] [cursor=pointer]
+        - link "Account" [ref=f3e42] [cursor=pointer]:
+          - /url: /account
+  - main [ref=f3e47]:
+    - generic [ref=f3e48]:
+      - generic [ref=f3e49]:
+        - link "CampusConnect" [ref=f3e50] [cursor=pointer]:
+          - /url: /
+        - paragraph [ref=f3e51]: LPU campus · One community, every connection
+      - generic [ref=f3e52]:
+        - heading "Welcome back" [level=1] [ref=f3e53]
+        - paragraph [ref=f3e54]: Sign in with your university account to keep your campus plans in one place.
+      - generic [ref=f3e55]:
+        - generic [ref=f3e56]: Continue as
+        - generic [ref=f3e57]:
+          - button "student" [pressed] [ref=f3e58] [cursor=pointer]
+          - button "organiser" [ref=f3e59] [cursor=pointer]
+          - button "admin" [ref=f3e60] [cursor=pointer]
+      - generic [ref=f3e61]:
+        - generic [ref=f3e62]:
+          - generic [ref=f3e63]: University email
+          - textbox "University email" [ref=f3e64]: aarav.sharma@lpu.in
+        - generic [ref=f3e65]:
+          - generic [ref=f3e66]: Password
+          - textbox "Password" [ref=f3e67]: password123
+          - link "Forgot password?" [ref=f3e69] [cursor=pointer]:
+            - /url: /forgot-password
+        - button "Sign in" [ref=f3e70] [cursor=pointer]
+      - generic [ref=f3e71]:
+        - paragraph [ref=f3e72]: Your campus account, securely connected
+        - paragraph [ref=f3e73]: Organiser and admin access is assigned by your university. Your role is verified after sign-in.
+      - generic [ref=f3e74]:
+        - paragraph [ref=f3e75]:
+          - text: New to CampusConnect?
+          - link "Create account" [ref=f3e76] [cursor=pointer]:
+            - /url: /register
+        - paragraph [ref=f3e77]: By continuing, you agree to our Terms of use and Privacy policy.

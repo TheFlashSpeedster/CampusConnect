@@ -1,0 +1,81 @@
+- generic [ref=f3e3]:
+  - banner [ref=f3e4]:
+    - generic [ref=f3e5]:
+      - generic [ref=f3e6]:
+        - link "CC CampusConnect LPU campus" [ref=f3e7] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f3e8]: CC
+          - generic [ref=f3e9]:
+            - generic [ref=f3e10]: CampusConnect
+            - generic [ref=f3e11]: LPU campus
+        - navigation "Primary" [ref=f3e12]:
+          - link "Home" [ref=f3e13] [cursor=pointer]:
+            - /url: /
+          - link "Explore" [ref=f3e18] [cursor=pointer]:
+            - /url: /explore
+          - link "Calendar" [ref=f3e23] [cursor=pointer]:
+            - /url: /calendar
+          - link "Saved" [ref=f3e27] [cursor=pointer]:
+            - /url: /saved
+          - link "Organise" [ref=f3e31] [cursor=pointer]:
+            - /url: /organise
+      - generic [ref=f3e34]:
+        - button "Toggle Theme" [ref=f3e35] [cursor=pointer]
+        - link "GDG" [ref=f3e79] [cursor=pointer]:
+          - /url: /account
+  - main [ref=f3e47]:
+    - generic [ref=f3e80]:
+      - generic [ref=f3e81]:
+        - link "Organiser" [ref=f3e82] [cursor=pointer]:
+          - /url: /organise
+        - button "Help" [ref=f3e86] [cursor=pointer]
+      - generic [ref=f3e87]:
+        - heading "Organiser account" [level=1] [ref=f3e88]
+        - paragraph [ref=f3e89]: Your profile, access and preferences
+      - generic [ref=f3e90]:
+        - paragraph [ref=f3e91]: Organiser · Verified club
+        - heading "GDG LPU" [level=2] [ref=f3e92]
+        - paragraph [ref=f3e93]: Technology community · LPU campus
+        - paragraph [ref=f3e94]: gdg@lpu.in
+      - generic [ref=f3e95]:
+        - generic [ref=f3e96]:
+          - paragraph [ref=f3e97]: "02"
+          - paragraph [ref=f3e98]: Live events
+        - generic [ref=f3e99]:
+          - paragraph [ref=f3e100]: "3998"
+          - paragraph [ref=f3e101]: Registrations
+        - generic [ref=f3e102]:
+          - paragraph [ref=f3e103]: "01"
+          - paragraph [ref=f3e104]: Draft
+      - link "Manage club profile" [ref=f3e105] [cursor=pointer]:
+        - /url: /organiser/club
+      - generic [ref=f3e106]:
+        - heading "Organiser workspace" [level=3] [ref=f3e107]
+        - generic [ref=f3e108]:
+          - link "Manage events Live events, drafts and registrations 03" [ref=f3e109] [cursor=pointer]:
+            - /url: /organise
+            - generic [ref=f3e110]:
+              - paragraph [ref=f3e111]: Manage events
+              - paragraph [ref=f3e112]: Live events, drafts and registrations
+            - generic [ref=f3e113]: "03"
+          - link "Team & permissions Manage your organising team 05" [ref=f3e117] [cursor=pointer]:
+            - /url: /organiser/club
+            - generic [ref=f3e118]:
+              - paragraph [ref=f3e119]: Team & permissions
+              - paragraph [ref=f3e120]: Manage your organising team
+            - generic [ref=f3e121]: "05"
+          - generic [ref=f3e125]:
+            - generic [ref=f3e126]:
+              - paragraph [ref=f3e127]: Club verification
+              - paragraph [ref=f3e128]: Approved by campus administration
+            - generic [ref=f3e129]: Verified
+      - generic [ref=f3e133]:
+        - heading "Settings" [level=3] [ref=f3e134]
+        - generic [ref=f3e135]:
+          - button "Notifications On" [ref=f3e136] [cursor=pointer]:
+            - generic [ref=f3e137]: Notifications
+            - generic [ref=f3e138]: "On"
+          - button "Password & security" [ref=f3e142] [cursor=pointer]
+      - generic [ref=f3e146]:
+        - button "Sign out" [ref=f3e147] [cursor=pointer]
+        - paragraph [ref=f3e148]: You're managing the GDG LPU club account

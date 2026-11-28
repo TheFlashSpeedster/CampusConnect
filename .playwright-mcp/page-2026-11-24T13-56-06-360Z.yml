@@ -1,0 +1,58 @@
+- generic [ref=f3e3]:
+  - banner [ref=f3e4]:
+    - generic [ref=f3e5]:
+      - generic [ref=f3e6]:
+        - link "CC CampusConnect LPU Phagwara" [ref=f3e7] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f3e8]: CC
+          - generic [ref=f3e9]:
+            - generic [ref=f3e10]: CampusConnect
+            - generic [ref=f3e11]: LPU Phagwara
+        - navigation [ref=f3e12]:
+          - link "Discover" [ref=f3e13] [cursor=pointer]:
+            - /url: /
+          - link "Browse" [ref=f3e17] [cursor=pointer]:
+            - /url: /events
+          - link "Calendar" [ref=f3e22] [cursor=pointer]:
+            - /url: /calendar
+          - link "My Tickets" [ref=f3e25] [cursor=pointer]:
+            - /url: /my-events
+          - link "DT Hub" [ref=f3e29] [cursor=pointer]:
+            - /url: /design-thinking
+      - generic [ref=f3e33]:
+        - button "Toggle Theme" [ref=f3e34] [cursor=pointer]
+        - button "Notifications" [ref=f3e38] [cursor=pointer]
+        - button "P Priya Sharma student" [ref=f3e43] [cursor=pointer]:
+          - generic [ref=f3e44]: P
+          - generic [ref=f3e45]:
+            - generic [ref=f3e46]: Priya Sharma
+            - generic [ref=f3e47]: student
+  - main [ref=f3e48]:
+    - generic [ref=f3e49]:
+      - generic [ref=f3e50]:
+        - generic [ref=f3e51]: CC
+        - heading "Welcome to CampusConnect · LPU" [level=1] [ref=f3e52]
+        - paragraph [ref=f3e53]: Sign in to explore Lovely Professional University (LPU) events and schedules
+      - generic [ref=f3e54]:
+        - generic [ref=f3e55]: "Quick 1-Click Demo Accounts (Pass: password123)"
+        - generic [ref=f3e60]:
+          - button "🎓 Student (Priya)" [ref=f3e61] [cursor=pointer]
+          - button "📋 Organiser (Kabir)" [ref=f3e62] [cursor=pointer]
+          - button "💻 Club Admin (Ananya)" [ref=f3e63] [cursor=pointer]
+          - button "🏛️ Venue Admin (Dr. Rao)" [active] [ref=f3e64] [cursor=pointer]
+          - button "⚡ Super Admin" [ref=f3e65] [cursor=pointer]
+      - generic [ref=f3e66]:
+        - generic [ref=f3e67]:
+          - text: Email Address
+          - textbox "you@campusconnect.internal" [ref=f3e72]: venueadmin@campusconnect.internal
+        - generic [ref=f3e73]:
+          - generic [ref=f3e74]:
+            - generic [ref=f3e75]: Password
+            - link "Forgot password?" [ref=f3e76] [cursor=pointer]:
+              - /url: /forgot-password
+          - textbox "••••••••" [ref=f3e81]: password123
+        - button "Sign In" [ref=f3e82] [cursor=pointer]
+        - generic [ref=f3e87]:
+          - text: Don't have an account yet?
+          - link "Register now" [ref=f3e88] [cursor=pointer]:
+            - /url: /register

@@ -1,0 +1,53 @@
+- generic [ref=f13e3]:
+  - banner [ref=f13e4]:
+    - generic [ref=f13e5]:
+      - generic [ref=f13e6]:
+        - link "CC CampusConnect LPU campus" [ref=f13e7] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f13e8]: CC
+          - generic [ref=f13e9]:
+            - generic [ref=f13e10]: CampusConnect
+            - generic [ref=f13e11]: LPU campus
+        - navigation "Primary" [ref=f13e12]:
+          - link "Home" [ref=f13e13] [cursor=pointer]:
+            - /url: /
+          - link "Explore" [ref=f13e18] [cursor=pointer]:
+            - /url: /explore
+          - link "Calendar" [ref=f13e23] [cursor=pointer]:
+            - /url: /calendar
+          - link "Saved" [ref=f13e27] [cursor=pointer]:
+            - /url: /saved
+          - link "Organise" [ref=f13e31] [cursor=pointer]:
+            - /url: /organise
+      - generic [ref=f13e34]:
+        - button "Toggle Theme" [ref=f13e35] [cursor=pointer]
+        - link "Priya" [ref=f13e49] [cursor=pointer]:
+          - /url: /account
+  - main [ref=f13e47]:
+    - generic [ref=f13e48]:
+      - generic [ref=f13e50]:
+        - button "Go back" [ref=f13e51] [cursor=pointer]
+        - generic [ref=f13e54]: Event details
+        - button "Save event" [ref=f13e55] [cursor=pointer]
+      - img "Full Loop E2E Workshop" [ref=f13e59]
+      - generic [ref=f13e60]:
+        - paragraph [ref=f13e61]: Workshops & Bootcamps · EVENT
+        - heading "Full Loop E2E Workshop" [level=1] [ref=f13e62]
+      - generic [ref=f13e63]:
+        - generic [ref=f13e67]:
+          - paragraph [ref=f13e68]: Saturday 5 December
+          - paragraph [ref=f13e69]: 2:00 PM – 4:00 PM
+        - generic [ref=f13e74]:
+          - paragraph [ref=f13e75]: CS Seminar Hall 101
+          - paragraph [ref=f13e76]: Lovely Professional University
+        - generic [ref=f13e80]:
+          - paragraph [ref=f13e81]: Google Developer Groups on Campus (GDG LPU)
+          - paragraph [ref=f13e82]: Organising club
+      - generic [ref=f13e83]:
+        - heading "About this event" [level=2] [ref=f13e84]
+        - paragraph [ref=f13e85]: Testing organiser creation, admin approval, student registration, cancellation, and event management.
+      - generic [ref=f13e86]:
+        - generic [ref=f13e87]: Free entry
+        - generic [ref=f13e88]: 100 seats left
+      - button "Registered · Cancel seat" [ref=f13e92] [cursor=pointer]
+      - paragraph [ref=f13e91]: Successfully registered for event

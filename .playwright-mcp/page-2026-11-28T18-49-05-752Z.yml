@@ -1,0 +1,72 @@
+- generic [ref=f12e3]:
+  - banner [ref=f12e4]:
+    - generic [ref=f12e5]:
+      - generic [ref=f12e6]:
+        - link "CC CampusConnect LPU campus" [ref=f12e7] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f12e8]: CC
+          - generic [ref=f12e9]:
+            - generic [ref=f12e10]: CampusConnect
+            - generic [ref=f12e11]: LPU campus
+        - navigation "Primary" [ref=f12e12]:
+          - link "Home" [ref=f12e13] [cursor=pointer]:
+            - /url: /
+          - link "Explore" [ref=f12e18] [cursor=pointer]:
+            - /url: /explore
+          - link "Calendar" [ref=f12e23] [cursor=pointer]:
+            - /url: /calendar
+          - link "Saved" [ref=f12e27] [cursor=pointer]:
+            - /url: /saved
+          - link "Organise" [ref=f12e31] [cursor=pointer]:
+            - /url: /organise
+      - generic [ref=f12e34]:
+        - button "Toggle Theme" [ref=f12e35] [cursor=pointer]
+        - link "Priya" [ref=f12e355] [cursor=pointer]:
+          - /url: /account
+  - main [ref=f12e47]:
+    - generic [ref=f12e48]:
+      - generic [ref=f12e49]:
+        - heading "Explore" [level=1] [ref=f12e50]
+        - paragraph [ref=f12e51]: Ongoing and concluded campus events from Macbease.
+      - searchbox "Search events or clubs" [active] [ref=f12e53]: Full Loop
+      - generic [ref=f12e54]:
+        - combobox "Filter by category" [ref=f12e56]:
+          - option "All categories" [selected]
+          - option "Cultural & Fests"
+          - option "Tech & Coding"
+          - option "Meetups & Socials"
+          - option "Sports & Gaming"
+        - combobox "Filter by status" [ref=f12e58]:
+          - option "Ongoing & expired" [selected]
+          - option "Ongoing only"
+          - option "Expired only"
+        - combobox "Filter by event type" [ref=f12e60]:
+          - option "Any event type" [selected]
+          - option "Free entry"
+          - option "Paid ticket"
+          - option "In-person"
+          - option "Online"
+        - combobox "Filter by club" [ref=f12e62]:
+          - option "All clubs" [selected]
+          - option "Society for Management Learning"
+          - option "Iqlipse lpu"
+          - option "Code Nexus"
+          - option "THE ASCENDERS"
+          - option "Pentaomnia"
+          - option "GRIFFIN"
+          - option "Vizion Forge"
+          - option "YUVAVERSE"
+          - option "WISSEN"
+          - option "DYC(DEPARTMENT OF YOUTH CAPITAL)"
+          - option "METAVERSE"
+          - option "CODINGBLOCKS LPU"
+          - option "National Service Scheme"
+          - option "CLOUT ADDA"
+          - option "DRIFTX PVT LTD"
+          - option "INFINITY ARCADE"
+      - generic [ref=f12e63]:
+        - paragraph [ref=f12e64]: 0 events on campus
+        - button "Reset filters" [ref=f12e356] [cursor=pointer]
+      - generic [ref=f12e65]:
+        - paragraph [ref=f12e357]: No events match these filters
+        - paragraph [ref=f12e358]: Try clearing a filter or searching for another keyword.

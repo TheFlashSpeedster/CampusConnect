@@ -1,0 +1,39 @@
+- generic [ref=f4e3]:
+  - banner [ref=f4e4]:
+    - generic [ref=f4e5]:
+      - generic [ref=f4e6]:
+        - link "CC CampusConnect LPU Phagwara" [ref=f4e7] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f4e8]: CC
+          - generic [ref=f4e9]:
+            - generic [ref=f4e10]: CampusConnect
+            - generic [ref=f4e11]: LPU Phagwara
+        - navigation [ref=f4e12]:
+          - link "Discover" [ref=f4e13] [cursor=pointer]:
+            - /url: /
+          - link "Browse" [ref=f4e17] [cursor=pointer]:
+            - /url: /events
+          - link "Calendar" [ref=f4e22] [cursor=pointer]:
+            - /url: /calendar
+          - link "My Tickets" [ref=f4e25] [cursor=pointer]:
+            - /url: /my-events
+          - link "Approvals & Venues" [ref=f4e29] [cursor=pointer]:
+            - /url: /admin/approvals
+          - link "DT Hub" [ref=f4e32] [cursor=pointer]:
+            - /url: /design-thinking
+      - generic [ref=f4e36]:
+        - button "Toggle Theme" [ref=f4e37] [cursor=pointer]
+        - button "Notifications" [ref=f4e41] [cursor=pointer]
+        - button "D Dr. Sunita Rao venue admin" [ref=f4e46] [cursor=pointer]:
+          - generic [ref=f4e47]: D
+          - generic [ref=f4e48]:
+            - generic [ref=f4e49]: Dr. Sunita Rao
+            - generic [ref=f4e50]: venue admin
+  - main [ref=f4e51]:
+    - generic [ref=f4e52]:
+      - generic [ref=f4e53]:
+        - generic [ref=f4e54]:
+          - heading "Venue Clearance & Approval Queue" [level=1] [ref=f4e55]
+          - paragraph [ref=f4e58]: Review submitted society events with automated conflict detection before granting official university approval
+        - generic [ref=f4e59]: 0 Pending Review
+      - generic [ref=f4e60]: Loading pending requests...

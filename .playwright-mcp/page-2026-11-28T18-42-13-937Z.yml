@@ -1,0 +1,54 @@
+- generic [ref=f4e3]:
+  - banner [ref=f4e4]:
+    - generic [ref=f4e5]:
+      - generic [ref=f4e6]:
+        - link "CC CampusConnect LPU campus" [ref=f4e7] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f4e8]: CC
+          - generic [ref=f4e9]:
+            - generic [ref=f4e10]: CampusConnect
+            - generic [ref=f4e11]: LPU campus
+        - navigation "Primary" [ref=f4e12]:
+          - link "Home" [ref=f4e13] [cursor=pointer]:
+            - /url: /
+          - link "Explore" [ref=f4e18] [cursor=pointer]:
+            - /url: /explore
+          - link "Calendar" [ref=f4e23] [cursor=pointer]:
+            - /url: /calendar
+          - link "Saved" [ref=f4e27] [cursor=pointer]:
+            - /url: /saved
+          - link "Organise" [ref=f4e31] [cursor=pointer]:
+            - /url: /organise
+      - generic [ref=f4e34]:
+        - button "Toggle Theme" [ref=f4e35] [cursor=pointer]
+        - link "Kabir" [ref=f4e49] [cursor=pointer]:
+          - /url: /account
+  - main [ref=f4e47]:
+    - generic [ref=f4e50]:
+      - generic [ref=f4e51]:
+        - generic [ref=f4e52]:
+          - generic [ref=f4e53]: Step 1 of 7
+          - generic [ref=f4e54]: ·
+          - generic [ref=f4e55]: Event Creation Wizard
+        - heading "Publish a New Campus Event" [level=1] [ref=f4e56]
+      - generic [ref=f4e57]:
+        - generic "1. Basic" [ref=f4e58]
+        - generic "2. Category" [ref=f4e59]
+        - generic "3. Timing" [ref=f4e60]
+        - generic "4. Venue" [ref=f4e61]
+        - generic "5. Capacity" [ref=f4e62]
+        - generic "6. Poster" [ref=f4e63]
+        - generic "7. Clash Review" [ref=f4e64]
+      - generic [ref=f4e65]:
+        - generic [ref=f4e66]:
+          - heading "1. Basic Event Information" [level=2] [ref=f4e67]
+          - generic [ref=f4e68]:
+            - text: Event Title *
+            - 'textbox "e.g., HackCampus 2026: 24-Hour AI Sprint" [ref=f4e69]': Full Loop E2E Workshop
+          - generic [ref=f4e70]:
+            - text: Short One-Line Summary
+            - textbox "Brief summary visible on mobile cards..." [ref=f4e71]: End-to-end role verification workshop
+          - generic [ref=f4e72]:
+            - text: Detailed Event Description *
+            - textbox "Agenda, speakers, prerequisites, and what students will gain..." [active] [ref=f4e73]: Testing organiser creation, admin approval, student registration, cancellation, and event management.
+        - button "Next Step" [ref=f4e75] [cursor=pointer]
